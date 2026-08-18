@@ -1,0 +1,17 @@
+Estimated parameters from nonlinear least-squares fitting
+
+theta = 29.999972932 degrees
+M     = 0.029999996873
+X     = 54.999998213
+
+Clean parameter values:
+theta = 30 degrees
+M = 0.03
+X = 55
+
+Data points: 1500
+t minimum: 6.049405473
+t maximum: 59.995170702
+Mean absolute residual: 2.559805438537e-06
+RMSE: 3.486161151312e-06
+Maximum absolute residual: 1.761505485542e-05
